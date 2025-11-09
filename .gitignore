@@ -1,0 +1,12 @@
+# Various development + environment artifacts
+.DS_Store
+.htaccess
+*.log
+
+# WordPress files
+wp-content/
+
+# Plugin
+!wp-content/plugins/chyburiak-uikit-elementor/
+wp-content/plugins/chyburiak-uikit-elementor/node_modules/
+wp-content/plugins/chyburiak-uikit-elementor/vendor/
