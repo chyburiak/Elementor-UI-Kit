@@ -1,0 +1,23 @@
+{
+    "name": "chyburiak/uikit-elementor",
+    "type": "project",
+    "require": {
+        "wp-coding-standards/wpcs": "^3.2",
+        "dealerdirect/phpcodesniffer-composer-installer": "^1.0"
+    },
+    "license": "GPLv3",
+    "authors": [
+        {
+            "name": "Stanislav Chyburiak"
+        }
+    ],
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    },
+    "scripts": {
+        "phpcs": "vendor/bin/phpcs",
+        "phpcbf": "vendor/bin/phpcbf"
+    }
+}
